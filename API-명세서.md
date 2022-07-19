@@ -1,0 +1,8 @@
+[📎](https://www.emojiall.com/ko/code/1F4CE) BASE URI: http://3.34.177.55:8000/
+
+|route|info|link|
+|---|---|---|
+|/auth|로그인 및 회원가입 관련 api|[명세서]()|
+|/user|유저 관련 api|[명세서]()|
+|/restaurant|식당 관련 api|[명세서]()|
+|/review|리뷰 관련 api|[명세서]()|
