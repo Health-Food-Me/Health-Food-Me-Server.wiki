@@ -2,8 +2,8 @@
 
 /review
 
-|method|route|info|view|role|
-|---|---|---|---|---|
+|method|route|info|view|role|link|
+|---|---|---|---|---|---|
 |POST|/review/user/:userId/restaurant/:restaurantId|리뷰 작성|리뷰 작성 화면|`김소현`|[명세서](https://chipped-hamburger-edb.notion.site/2923b26a16c54274be19765ba86c475c)|
 |PUT|/review/:reviewId|리뷰 수정|리뷰 수정 화면|`김소현`|[멍세서](https://chipped-hamburger-edb.notion.site/8f02f6b8f9974fb8b26b3d5d11c0e7c7)|
 |DELETE|/review/:reviewId/:restaurantId|리뷰 삭제||`이현우`|[명세서](https://chipped-hamburger-edb.notion.site/7a1c364ebda84306afa7ff18987e3523)|
