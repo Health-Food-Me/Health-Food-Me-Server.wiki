@@ -1,3 +1,7 @@
+### [📎](https://www.emojiall.com/ko/code/1F4CE) BASE URI: http://3.34.177.55:8000/
+
+/restaurant
+
 |method|route|info|view|role|
 |---|---|---|---|---|
 |GET|[/restaurant?longitude=""&latitude=""&zoom=""&category=""](https://chipped-hamburger-edb.notion.site/3f3ef855b80a470da6c6d3bdb39c6112)|메인 지도|메인 화면|`이현우`|
