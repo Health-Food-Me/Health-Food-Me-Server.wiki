@@ -1,4 +1,3 @@
-[📎](https://www.emojiall.com/ko/code/1F4CE) BASE URI: http://3.34.177.55:8000/
 
 /review
 
